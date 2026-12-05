@@ -57,6 +57,7 @@ SDG-094C-HDFC/ggg
 .PJ:
     coins: 37
 SDG-09AB-KX7D/admin_sidrungame
+.Myapp:
 .PJ:
     coins: 371
 SDG-0AF0-W40W/lemechentmonsieur666
