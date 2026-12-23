@@ -18,7 +18,7 @@
     CCS: autorisé
 541354/sidrungame
 .PJ:
-    coins: 59
+    coins: 64
 .Espace de stckage:
 SDG-31316/Nans
 .PJ:
